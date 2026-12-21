@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0q4ey_uy6-l29.js"
+3:I[32523,["$2"],"default"]
+4:I[85488,["$2"],"default"]
+5:"/_next/static/chunks/2djiuq2zhpjry.js"
+6:I[67139,["$2","$5"],"default"]
+a:I[10211,["$2"],"ClientPageRoot"]
+d:I[38497,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[38497,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[38497,["$2"],"$13"]
+16:I[90416,["$2"],"default",1]
+:HL["/_next/static/chunks/01akwylnvvrsg.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"Component":"$6","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2djiuq2zhpjry.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0q4ey_uy6-l29.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"tomorrow","data-crt":"off","className":"qWPVXG_variable LBIahW_variable j-1uQW_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1nWYtfcG_i4LreoQgWeNd"}
+8:C
+b:{}
+c:"$9:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","1",{"name":"description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","4",{"property":"og:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}],["$","meta","5",{"property":"og:site_name","content":"USAMA IMDAD"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","9",{"name":"twitter:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}]]

@@ -1,0 +1,94 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0q4ey_uy6-l29.js"
+3:I[32523,["$2"],"default"]
+4:I[85488,["$2"],"default"]
+5:"/_next/static/chunks/2djiuq2zhpjry.js"
+6:I[67139,["$2","$5"],"default"]
+c:I[38497,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[38497,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[38497,["$2"],"$12"]
+15:I[90416,["$2"],"default",1]
+:HL["/_next/static/chunks/01akwylnvvrsg.css","style"]
+:HL["/_next/static/media/FiraCode-s.p.060qjcmg_41f4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_400-s.p.3xdfs0-p_zi4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_500-s.p.11q3guvgd1r20.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_700-s.p.2dfeoyem8ph0h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/JetBrainsMono-s.p.013tcyr58qp0n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/_next/static/chunks/0a46nh7dm_h1x.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"repo","t":"d","k":"nodejs-boilerplate","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"projects","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","projects","nodejs-boilerplate"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0q4ey_uy6-l29.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"tomorrow","data-crt":"off","className":"qWPVXG_variable LBIahW_variable j-1uQW_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1nWYtfcG_i4LreoQgWeNd"}
+16:"/_next/static/chunks/0a46nh7dm_h1x.js"
+17:I[33191,["$2","$16"],"default"]
+8:C
+18:T1076,# Node.js + Express.js Authentication API Boilerplate
+
+This is a project meant to be used as a starting point for APIs that require user authentication (registration and sign on). Sign on sessions are showcased with protected routes that pass through authentication middleware. API is designed to be consumed by a SPA.
+
+**This is a WIP**, if you find any issues or concerns with the security of the implementation, please, open a new issue or contact me directly [@yanglorenzana](https://twitter.com/yanglorenzana) on Twitter.
+
+> Read the [tutorial series](https://www.ylorenzana.rocks/nodejs-api-authentication-tutorial-pt-1/) for this project if you'd like a more detailed explanation and walkthrough.
+
+### WIP:
+
+- Password reset mechanism
+- Account lockout after too many unsuccessful login attempts
+- ~~Another security mechanism against CSRF~~ :heavy_check_mark:
+
+### TODO:
+
+- Request throttling
+
+Tried following [json:api](http://jsonapi.org/) specification for the design of the API for the error responses, but didn't get a good example for other response objects.
+
+Project uses [mongoose](http://mongoosejs.com/) for data modeling and [express.js](https://expressjs.com/) for easy server setup.
+
+The auth system uses 16 random bytes generated with the [node.js crypto module](https://nodejs.org/api/crypto.html#crypto_crypto_randombytes_size_callback) as authentication tokens.
+
+## Project Setup
+
+To run project locally:
+
+- Clone repo
+- `npm install` in root directory
+- Add your mongoDB uri to `secrets.js` file or add it to your ENV variables
+- `npm start` to run nodemon in watch mode
+- Use [postman](https://https://www.getpostman.com/) to test endpoints or curl if you're cool
+
+## Overview of auth system:
+
+1.  User registers account. Password is hashed and salted with bcrypt and is stored in database
+2.  User enters credentials, server validates credentials. If valid, a random 16 byte token is generated and stored in database along with the user ID of the requesting user
+3.  Token is set in a cookie along with the server's response
+4.  Client includes cookie on subsequent requests.
+5.  Protected endpoints send request through authentication middleware, which checks token received in request to exist in database and have a status of 'valid'. The endpoints that use the authentication in this project are the GET/DELETE api/users/me and PUT api/users/logout. Meant to serve as examples of how it would work
+6.  To logout, client would send request to api/users/logout with their auth token. If token exists and is valid, set session status as 'expired'
+
+### CSRF Protection
+
+1.  Implemented CSRF-tokens for CSRF mitigation. Read more at 'Synchronizer (CSRF) Tokens' section of [OWASP CSRF Prevention](<https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)_Prevention_Cheat_Sheet#General_Recommendations_For_Automated_CSRF_Defense>)
+2.  Added new key to session schema. Every session now includes csrfToken key.
+3.  Whenever a new user registers or existing user logs in, a new session is initialized. Sessions now require a csrfToken to be generated along with the original bearer token (using the same `generateToken()` method).
+4.  Once session is initalized, server sets bearer token in a token cookie, but also responds with the session's csrf-token in body.
+5.  This csrf-token **must** be attached to the headers of every request as `csrf-token: 'YOUR TOKEN HERE'` that _would change/modify server-side state_. In this case, the `DELETE api/users/me` and `PUT api/users/logout` routes require a csrf token.
+6.  Protected routes use `csrfCheck` middleware. This middleware should be added to any route that would change state. The csrfCheck for the delete user route is somewhat redundant as it requires the user to provide credentials, but I included it to serve as example.
+
+An example of login route response and placing the csrf-token in headers:
+
+[![postman-example.png](https://s33.postimg.cc/6723bdo8v/postman-example.png)](https://postimg.cc/image/wfd80r8cb/)
+
+## License
+
+[MIT](https://github.com/ylorenzana/node-express-api-auth/blob/master/LICENSE)
+
+---
+
+Feedback and PR's welcome. Follow me [@yanglorenzana](https://twitter.com/yanglorenzana), DM's always open.
+b:["$","$L17",null,{"snapshot":{"portfolio":{"profile":{"name":"USAMA IMDAD","title":"Applied AI Engineer · Co-founder at Naqsh","bio":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail.","location":"Lahore, Pakistan","email":"usamaimdadsian@gmail.com","avatar_url":null,"socials":{"blog":"https://tlueaftab.com/","blog_name":"TlueAftab","github":"https://github.com/usamaimdadsian/","github_name":"usamaimdadsian","linkedin":"https://www.linkedin.com/in/usama-imdad/","linkedin_name":"linkedin.com/in/usama-imdad","upwork":"https://www.upwork.com/freelancers/~011205f723950c7f04","upwork_name":"Usama Imdad","x":"https://x.com/UsamaImdadSian/","x_name":"@UsamaImdadSian","youtube":"https://www.youtube.com/@UsamaImdadSian","youtube_name":"@UsamaImdadSian"}},"experience":[{"id":"633cc36a-4d9e-481b-96d5-b63aa22be662","role":"Co-founder","organization":"Naqsh","date_text":"Jun 2026 - Present","kind":"work"},{"id":"f152a568-b0c3-4d4c-a98a-228609902296","role":"Full Stack Developer","organization":"Vending Central, Lahore","date_text":"Feb 2023 - Present","kind":"work"},{"id":"1e840109-1a72-48c6-a49d-b62f0bd8c84c","role":"ML Engineer","organization":"iNeuronltd, Lahore","date_text":"Feb 2022 - Oct 2022","kind":"work"},{"id":"89a061b2-dc1a-4191-a738-16642ce288a2","role":"Full Stack Developer","organization":"Slimlogix, Lahore","date_text":"Dec 2020 - Feb 2022","kind":"work"},{"id":"bc266a6f-cb91-4d44-93a0-039c17c740f4","role":"Developer","organization":null,"date_text":"Aug 2020 - Present","kind":"project"},{"id":"b0cfc446-799c-4e28-a6ee-a882ae38a351","role":"Data Scientist / AI Engineer","organization":"Maincode, Remote","date_text":"Aug 2025 - Jun 2026","kind":"work"},{"id":"d843980e-8cf8-4bfd-ab03-74510d530ecb","role":"Research Assistant","organization":"Lahore University of Management Sciences","date_text":"Feb 2023 - Present","kind":"work"},{"id":"dd5d0020-abee-491d-8446-607698568a0d","role":"Computer Vision Products","organization":"Detection, tracking, gaze, face recognition","date_text":null,"kind":"project"},{"id":"1967079f-b8ca-4eee-9ab7-42ca9d1eae67","role":"Recommendation & Web Platforms","organization":"React, Node.js, Laravel","date_text":null,"kind":"project"},{"id":"8ca7feae-0cc2-41dc-82a5-e6a0b49a33de","role":"Edge & Streaming Optimization","organization":"FFmpeg, Jetson, NGINX","date_text":null,"kind":"project"},{"id":"6ce370b3-76d6-476a-854e-e1c5aafc477a","role":"Automation Workflows","organization":"Scraping, publishing, SEO","date_text":null,"kind":"project"},{"id":"4929216f-2ad7-4f54-8988-8979bd70428a","role":"Deployment & Infrastructure","organization":"Docker, NGINX, Linux VPS","date_text":null,"kind":"project"}],"skills":[{"key":"Applied AI & Computer Vision","value":"Computer vision, PyTorch, Edge inference, YOLO, Detectron2, Transformers, CLIP, TensorFlow"},{"key":"Data & LLM Infrastructure","value":"LLM data pipelines, RAG, Apache Nutch, Airflow, ETL, LangChain, LangGraph, Spark, Pandas"},{"key":"Cloud & Deployment","value":"AWS, Docker, Linux, NGINX, CI/CD, NVIDIA Jetson, FFmpeg, RTSP/HLS, Observability"},{"key":"Full-Stack Engineering","value":"React, Next.js, Flask, Node.js, Laravel, Vue.js, REST APIs, n8n"},{"key":"Languages & Databases","value":"Python, JavaScript/TypeScript, PostgreSQL, C++, PHP, MySQL, MongoDB, SQLite, Redis"}],"education":[{"degree":"Bachelor's in Computer Engineering","institution":"COMSATS University, Lahore","date":"Graduation Date: Aug 2020"},{"degree":"Master's in Data Science","institution":"Information Technology University, Lahore","date":"Graduation Date: Jan 2026"}],"certifications":[{"name":"SQL (Basics)","link":"https://www.hackerrank.com/certificates/74f51a1465c9","link_name":"HackerRank","date":"Nov 2022"},{"name":"Deep Neural Networks with PyTorch","link":"https://www.coursera.org/account/accomplishments/verify/U3EKJ74NZKG9","link_name":"IBM (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Engineering for Production (MLOps)","link":"https://coursera.org/verify/specialization/WRV6YBNUY6J4","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2022"},{"name":"Learn GitHub Actions for CI/CD DevOps Pipelines","link":null,"link_name":"Udemy","date":"Nov 2023"},{"name":"Introduction to C++","link":null,"link_name":"Simplilearn","date":"Nov 2023"},{"name":"Machine Learning Modeling Pipelines in Production","link":"https://www.coursera.org/account/accomplishments/verify/MUDQSM5ZUY5G","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Data Lifecycle in Production","link":"https://www.coursera.org/account/accomplishments/verify/EWZT8ZE9GJ2M","link_name":"DeepLearning.AI (Coursera)","date":"Dec 2022"},{"name":"Introduction to Machine Learning in Production","link":"https://www.coursera.org/account/accomplishments/verify/RZG4ZV7SDBWT","link_name":"DeepLearning.AI (Coursera)","date":"Nov 2022"},{"name":"Registered Computer Engineer","link":null,"link_name":"Pakistan Engineering Council","date":"Oct 2021"}]},"projects":[{"created_at":"2026-12-19T08:50:05.803357Z","demo_url":null,"description":null,"featured":false,"forks":0,"hidden":false,"homepage":null,"html_url":"https://github.com/usamaimdadsian/NodeJs-BoilerPlate","id":"16e3a385-2435-4776-b7b0-e0c7c746d3ce","impact":null,"language":"JavaScript","last_synced_at":"2026-12-20T11:01:05.688144Z","name":"NodeJs-BoilerPlate","problem":null,"pushed_at":"2022-02-02T13:01:27Z","readme":"$18","repo_id":454775872,"slug":"nodejs-boilerplate","solution":null,"sort_order":0,"stars":1,"summary":null,"technologies":[],"topics":[],"updated_at":"2026-12-20T11:01:05.688144Z"}]},"slug":"nodejs-boilerplate"}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"NodeJs-BoilerPlate | USAMA IMDAD"}],["$","meta","1",{"name":"robots","content":"index, follow"}],["$","meta","2",{"property":"og:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","3",{"property":"og:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}],["$","meta","4",{"property":"og:site_name","content":"USAMA IMDAD"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","8",{"name":"twitter:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}]]

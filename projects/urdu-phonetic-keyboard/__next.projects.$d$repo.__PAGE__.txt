@@ -1,0 +1,355 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0q4ey_uy6-l29.js"
+3:I[32523,["$2"],"default"]
+4:I[85488,["$2"],"default"]
+5:"/_next/static/chunks/2djiuq2zhpjry.js"
+6:I[67139,["$2","$5"],"default"]
+f:"/_next/static/chunks/0a46nh7dm_h1x.js"
+10:I[33191,["$2","$f"],"default"]
+15:"ViewportBoundary"
+16:I[38497,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[38497,["$2"],"$17"]
+19:"$Sreact.suspense"
+:HL["/_next/static/chunks/01akwylnvvrsg.css","style"]
+8:X
+b:X
+b:C
+11:T3136,# phonetic-urdu-keyboard
+
+Phonetic Urdu input for the web: **type Latin letters and Urdu Unicode appears.**
+Works in `<input>`, `<textarea>` and contenteditable editors (TipTap, ProseMirror,
+plain `contenteditable`). Ships a floating on-screen Urdu keyboard popup, a
+word-level Roman→Urdu converter, and optional React adapters.
+
+[![npm version](https://img.shields.io/npm/v/@usamaimdadsian/phonetic-urdu-keyboard.svg)](https://www.npmjs.com/package/@usamaimdadsian/phonetic-urdu-keyboard)
+[![license: MIT](https://img.shields.io/npm/l/@usamaimdadsian/phonetic-urdu-keyboard.svg)](./LICENSE)
+[![zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)](./package.json)
+[![GitHub repository](https://img.shields.io/badge/repo-GitHub-181717?logo=github)](https://github.com/usamaimdadsian/urdu-phonetic-keyboard)
+
+The transliteration engine is a 1:1 port of the classic UrduBar-style mapping
+used by the tvpms portal, plus the standard "Normal" Urdu QWERTY chart
+(InPage / Pakistani schools) as both a physical-keyboard layout and the
+on-screen popup.
+
+![The floating Urdu keyboard popup](./docs/keyboard-popup.jpg)
+
+## Features
+
+- **Phonetic typing** — type Latin, get Urdu, in any focused field. Only
+  *mapped* keys convert; spaces, Enter, arrows and IME composition pass
+  through untouched.
+- **Standard Urdu QWERTY chart** as both a physical-keyboard layout and an
+  on-screen popup, with the retroflex/diacritic Shift layer (ٹ ڑ ں ۃ …).
+- **Floating on-screen keyboard** — draggable, anchors to your caret and
+  follows it as you move, flashes the key you press (click *or* physical
+  keyboard), EN/اردو board toggle, Shift layer.
+- **App-wide React layer** — `<UrduInputProvider>` with a floating draggable
+  settings widget, persisted enable/disable switches, auto-show-while-writing,
+  and opt-out for sensitive forms.
+- **Word converter** — `toUrdu("assalam o alaikum")` for bulk Roman→Urdu.
+- **Zero dependencies** — framework-agnostic core; the React adapters are an
+  optional peer dependency.
+- **Themeable** — self-contained CSS driven by `--puk-*` variables, with a
+  neutral default look (no opinionated branding).
+
+## See it working
+
+**Phonetic typing** — Latin keys turn into Urdu as you type (`a`→ا, `s`→س,
+`l`→ل, `m`→م…), and the on-screen board lights up each key as you press it:
+
+![Phonetic typing demo](./docs/demo-phonetic.gif)
+
+**On-screen keyboard** — click keys to insert at the caret, Shift for the
+retroflex/diacritic layer (ٹ، ڑ، زبر…), space and ⌫, and an EN/اردو board
+toggle:
+
+![Keyboard popup demo](./docs/demo-popup.gif)
+
+## Install
+
+```sh
+npm install @usamaimdadsian/phonetic-urdu-keyboard
+# or
+pnpm add @usamaimdadsian/phonetic-urdu-keyboard
+```
+
+## Quick start
+
+### Vanilla JS
+
+```ts
+import { attachUrduPhonetic } from '@usamaimdadsian/phonetic-urdu-keyboard'
+
+const el = document.querySelector('textarea')!
+const detach = attachUrduPhonetic(el)          // mode: 'phonetic' (default)
+// …later
+detach()
+```
+
+Only *mapped* keys are converted — spaces, Enter, arrows, Backspace and
+modifier shortcuts pass through untouched, and IME composition (a real Urdu
+keyboard) is never intercepted.
+
+### React
+
+```tsx
+import { useRef } from 'react'
+import { useUrduPhonetic } from '@usamaimdadsian/phonetic-urdu-keyboard/react'
+
+function Excerpt() {
+  const ref = useRef<HTMLTextAreaElement>(null)
+  useUrduPhonetic(ref, { enabled: true })      // attach/detach + re-attach on toggle
+  return <textarea ref={ref} />
+}
+```
+
+### TipTap
+
+```tsx
+import { useEditor } from '@tiptap/react'
+import StarterKit from '@tiptap/starter-kit'
+import { urduPhoneticChar, isUrduPhoneticEvent } from '@usamaimdadsian/phonetic-urdu-keyboard'
+
+const editor = useEditor({
+  extensions: [StarterKit],
+  editorProps: {
+    handleKeyDown(view, event) {
+      if (!isUrduPhoneticEvent(event)) return false
+      const ch = urduPhoneticChar(event.key)
+      if (ch === undefined) return false
+      view.dispatch(view.state.tr.insertText(ch))
+      return true
+    },
+  },
+})
+```
+
+### App-wide: provider + settings widget
+
+Wrap the app in `<UrduInputProvider>` and **every** editable surface (inputs,
+textareas, contenteditable editors) gets phonetic input and the popup — no
+per-field wiring. The provider also renders the board when it's open and owns
+two persisted settings (localStorage):
+
+```tsx
+import { UrduInputProvider } from '@usamaimdadsian/phonetic-urdu-keyboard/react'
+import '@usamaimdadsian/phonetic-urdu-keyboard/keyboard.css'
+
+<UrduInputProvider>
+  <App />
+</UrduInputProvider>
+```
+
+That's all you need. The provider:
+
+- listens for phonetic input in **every** focused field,
+- **auto-shows the keyboard while writing** — focusing any input/textarea/
+  contenteditable opens the board; focusing a non-editable control closes it,
+- renders a **floating draggable widget** (a keyboard icon, bottom-right by
+  default) whose menu holds the enable/disable switches:
+  - **Phonetic typing** (persisted) — type Latin, get Urdu.
+  - **On-screen keyboard** (persisted) — make the board available.
+  - **Show / Hide keyboard** — toggle the board right now.
+
+Drag the widget anywhere; its position persists. The default glyph is a
+keyboard icon (inline SVG, no icon-library dependency) — pass your own node to
+customize it:
+
+```tsx
+<UrduInputProvider widget={<UrduInputWidget icon={<YourIcon />} />}>
+```
+
+Opt a form out entirely (e.g. login/credential fields) with
+`data-urdu-input="off"` on the element or an ancestor — passwords are never
+converted or popped over regardless.
+
+Prefer an inline button instead of the floating widget? Render
+`<UrduInputControl />` anywhere and pass `widget={false}` to the provider.
+
+Inside the provider, `useUrduInput()` exposes everything:
+
+```tsx
+const {
+  phonetic, setPhonetic,     // persisted switch
+  popup, setPopup,           // persisted switch
+  popupOpen, setPopupOpen,   // board shown
+  setInsertHandler,          // editor registers its own insert (e.g. TipTap)
+  insertChar, deleteBackward,
+} = useUrduInput()
+```
+
+Rich editors should register their insert handler so board clicks go through
+the editor's pipeline:
+
+```tsx
+useEffect(() => {
+  setInsertHandler((ch) => editor.commands.insertContent(ch))
+  return () => setInsertHandler(null)
+}, [editor, setInsertHandler])
+```
+
+### The popup keyboard
+
+```tsx
+import { useState } from 'react'
+import { UrduKeyboard, UrduKeyboardToggle } from '@usamaimdadsian/phonetic-urdu-keyboard/react'
+import '@usamaimdadsian/phonetic-urdu-keyboard/keyboard.css'   // once, app-wide
+
+function Editor({ editor }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <>
+      <UrduKeyboardToggle open={open} onToggle={setOpen} />
+      {open && (
+        <UrduKeyboard
+          anchor={editor.view.dom}
+          onInsert={(ch) => editor.commands.insertContent(ch)}
+          onDelete={() => editor.commands.deleteSelection()}
+        />
+      )}
+    </>
+  )
+}
+```
+
+Keys insert at the caret of whatever field has focus (the board never steals
+focus). It anchors to the caret and follows it as you move through the text —
+unless you drag it somewhere, in which case your placement wins. It stays open
+while you keep writing (clicks that move the caret keep it) and closes on
+Escape, ✕, or when focus leaves the field for good. The physical Shift key
+lights up the board's Shift layer while held, and every press — click or
+physical — flashes the matching on-screen key.
+
+Vanilla, without React:
+
+```ts
+import { createUrduKeyboard } from '@usamaimdadsian/phonetic-urdu-keyboard'
+import '@usamaimdadsian/phonetic-urdu-keyboard/keyboard.css'
+
+const kb = createUrduKeyboard({
+  anchor: document.querySelector('#editor')!,
+  onInsert: (ch) => insertTextAtCaret(el, ch),
+  onDelete: () => deleteBackwardAtCaret(el),
+  onClose: () => kb.destroy(),
+})
+```
+
+## What's inside
+
+| Export | From | What it does |
+| --- | --- | --- |
+| `urduPhoneticChar(key)` | `.` | Latin `KeyboardEvent.key` → Urdu char (case-sensitive, with lowercase fallback so Shift/Caps letters still map). `undefined` for unmapped keys. |
+| `isUrduPhoneticEvent(e)` | `.` | Guard: not composing, no modifiers, key has a mapping. |
+| `URDU_PHONETIC_MAP` | `.` | The full char map. |
+| `URDU_LAYOUT`, `URDU_BY_CODE`, `LATIN_HINT`, `chartChar(code, shift)` | `.` | The standard Urdu QWERTY chart (physical keys, Shift layer). |
+| `toUrdu(roman)` | `.` | Word-level Roman→Urdu converter ("assalam o alaikum" → "اسلام العلیکم"), for bulk-convert use. |
+| `insertTextAtCaret(el, text)` / `deleteBackwardAtCaret(el)` | `.` | Caret-aware insert/delete for input/textarea/contenteditable, firing native `input` events so controlled components update. |
+| `attachUrduPhonetic(el, opts?)` | `.` | Wire the engine into any editable element; returns a detach fn. `opts.mode`: `'phonetic'` (default) or `'chart'`. |
+| `createUrduKeyboard(opts)` | `.` | The floating draggable popup (vanilla). |
+| `useUrduPhonetic(ref, opts)` | `./react` | Hook: attach/detach + re-attach on `enabled`/`mode` change. |
+| `<UrduKeyboard>` / `<UrduKeyboardToggle>` | `./react` | React wrappers for the popup. |
+| `<UrduInputProvider>` / `useUrduInput()` | `./react` | App-wide layer: global phonetic listener, auto-show-while-writing, persisted enable/disable switches, globally-rendered board + floating widget. |
+| `<UrduInputWidget icon?>` | `./react` | The floating draggable keyboard-icon button (rendered automatically by the provider; `widget={false}` to opt out, `icon` to customize). |
+| `<UrduInputControl>` | `./react` | Inline ا▾ settings button with the same switches. |
+
+## The phonetic map
+
+| Key | Urdu | Key | Urdu | Key | Urdu |
+| --- | --- | --- | --- | --- | --- |
+| `a` | ا | `A` | آ | `b` | ب |
+| `p` | پ | `t` | ت | `T` | ٹ |
+| `C` | ث | `j` | ج | `c` | چ |
+| `H` | ح | `K` | خ | `d` | د |
+| `D` | ڈ | `Z` | ذ | `r` | ر |
+| `R` | ڑ | `z` | ز | `X` | ژ |
+| `s` | س | `x` | ش | `S` | ص |
+| `J` | ض | `v` | ط | `V` | ظ |
+| `e` | ع | `G` | غ | `f` | ف |
+| `q` | ق | `k` | ک | `g` | گ |
+| `l` | ل | `m` | م | `n` | ن |
+| `N` | ں | `w` | و | `o` | ہ |
+| `h` | ھ | `u` | ء | `U` | ئ |
+| `i` | ی | `y` | ے | `.` | ۔ |
+| `?` | ؟ | `;` | ؛ | `,` | ، |
+
+Digits `0`–`9` map to Urdu numerals `۰`–`۹`. Lowercase and uppercase letters
+map to *different* letters (e.g. `c`→چ but `C`→ث); a Shifted or Caps-locked
+letter with no exact entry falls back to its lowercase mapping, so Latin never
+leaks into Urdu text.
+
+## Theming the popup
+
+`keyboard.css` is self-contained (no Tailwind, no framework) and ships a
+**neutral default look** — a light panel, soft gray keys, one indigo accent.
+It deliberately carries no opinionated branding; apply your own style by
+overriding the custom properties on `:root` (or any ancestor). For example,
+a dark dashboard theme:
+
+```css
+:root {
+  --puk-bg: hsl(222 47% 9%);
+  --puk-fg: hsl(210 40% 98%);
+  --puk-border: hsl(217 33% 20%);
+  --puk-key-bg: hsl(217 33% 17%);
+  --puk-key-fg: hsl(210 40% 98%);
+  --puk-key-hover: hsl(217 33% 25%);
+  --puk-accent: hsl(217 91% 60%);
+  --puk-accent-fg: hsl(222 47% 7%);
+  --puk-shadow: 0 12px 32px rgb(0 0 0 / 0.5);
+  --puk-font-urdu: 'Nafees Web Naskh', 'Noto Nastaliq Urdu', serif;
+}
+```
+
+The same variables style the board, the floating widget and its menu.
+
+## Notes
+
+- **RTL rendering**: this package produces Urdu *text*; pair it with your
+  Nafees (Nafees Web Naskh) webfont and `dir="rtl"` styling for display.
+- **Word converter is best-effort**: Roman Urdu is ambiguous; `toUrdu()` maps
+  common patterns and a small phrase list. For live typing use the phonetic
+  engine.
+- The popup's ⌫ maps to `onDelete` — wire it to your editor's backspace
+  (TipTap: `editor.commands.deleteSelection()` or a Range-based delete).
+
+## Support
+
+If this package saves you time, you can fuel more development with a
+donation on Gumroad — pay whatever you want, $1 or more:
+
+[![Support on Gumroad](https://img.shields.io/badge/Support-Gumroad-FF90E8?logo=gumroad&logoColor=white)](https://usamaimdadsian.gumroad.com/l/fdiild)
+
+Every bit is appreciated — it keeps this package free, maintained and
+dependency-free.
+
+## Repository
+
+Source code, issues and releases:
+[github.com/usamaimdadsian/urdu-phonetic-keyboard](https://github.com/usamaimdadsian/urdu-phonetic-keyboard)
+
+```sh
+git clone https://github.com/usamaimdadsian/urdu-phonetic-keyboard.git
+cd urdu-phonetic-keyboard
+npm install
+npm run build        # tsup → dist/ (ESM + CJS + .d.ts)
+```
+
+## License
+
+[MIT](./LICENSE) © 2026 Usama Imdade:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"snapshot":{"portfolio":{"profile":{"name":"USAMA IMDAD","title":"Applied AI Engineer · Co-founder at Naqsh","bio":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail.","location":"Lahore, Pakistan","email":"usamaimdadsian@gmail.com","avatar_url":null,"socials":{"blog":"https://tlueaftab.com/","blog_name":"TlueAftab","github":"https://github.com/usamaimdadsian/","github_name":"usamaimdadsian","linkedin":"https://www.linkedin.com/in/usama-imdad/","linkedin_name":"linkedin.com/in/usama-imdad","upwork":"https://www.upwork.com/freelancers/~011205f723950c7f04","upwork_name":"Usama Imdad","x":"https://x.com/UsamaImdadSian/","x_name":"@UsamaImdadSian","youtube":"https://www.youtube.com/@UsamaImdadSian","youtube_name":"@UsamaImdadSian"}},"experience":[{"id":"633cc36a-4d9e-481b-96d5-b63aa22be662","role":"Co-founder","organization":"Naqsh","date_text":"Jun 2026 - Present","kind":"work"},{"id":"f152a568-b0c3-4d4c-a98a-228609902296","role":"Full Stack Developer","organization":"Vending Central, Lahore","date_text":"Feb 2023 - Present","kind":"work"},{"id":"1e840109-1a72-48c6-a49d-b62f0bd8c84c","role":"ML Engineer","organization":"iNeuronltd, Lahore","date_text":"Feb 2022 - Oct 2022","kind":"work"},{"id":"89a061b2-dc1a-4191-a738-16642ce288a2","role":"Full Stack Developer","organization":"Slimlogix, Lahore","date_text":"Dec 2020 - Feb 2022","kind":"work"},{"id":"bc266a6f-cb91-4d44-93a0-039c17c740f4","role":"Developer","organization":null,"date_text":"Aug 2020 - Present","kind":"project"},{"id":"b0cfc446-799c-4e28-a6ee-a882ae38a351","role":"Data Scientist / AI Engineer","organization":"Maincode, Remote","date_text":"Aug 2025 - Jun 2026","kind":"work"},{"id":"d843980e-8cf8-4bfd-ab03-74510d530ecb","role":"Research Assistant","organization":"Lahore University of Management Sciences","date_text":"Feb 2023 - Present","kind":"work"},{"id":"dd5d0020-abee-491d-8446-607698568a0d","role":"Computer Vision Products","organization":"Detection, tracking, gaze, face recognition","date_text":null,"kind":"project"},{"id":"1967079f-b8ca-4eee-9ab7-42ca9d1eae67","role":"Recommendation & Web Platforms","organization":"React, Node.js, Laravel","date_text":null,"kind":"project"},{"id":"8ca7feae-0cc2-41dc-82a5-e6a0b49a33de","role":"Edge & Streaming Optimization","organization":"FFmpeg, Jetson, NGINX","date_text":null,"kind":"project"},{"id":"6ce370b3-76d6-476a-854e-e1c5aafc477a","role":"Automation Workflows","organization":"Scraping, publishing, SEO","date_text":null,"kind":"project"},{"id":"4929216f-2ad7-4f54-8988-8979bd70428a","role":"Deployment & Infrastructure","organization":"Docker, NGINX, Linux VPS","date_text":null,"kind":"project"}],"skills":[{"key":"Applied AI & Computer Vision","value":"Computer vision, PyTorch, Edge inference, YOLO, Detectron2, Transformers, CLIP, TensorFlow"},{"key":"Data & LLM Infrastructure","value":"LLM data pipelines, RAG, Apache Nutch, Airflow, ETL, LangChain, LangGraph, Spark, Pandas"},{"key":"Cloud & Deployment","value":"AWS, Docker, Linux, NGINX, CI/CD, NVIDIA Jetson, FFmpeg, RTSP/HLS, Observability"},{"key":"Full-Stack Engineering","value":"React, Next.js, Flask, Node.js, Laravel, Vue.js, REST APIs, n8n"},{"key":"Languages & Databases","value":"Python, JavaScript/TypeScript, PostgreSQL, C++, PHP, MySQL, MongoDB, SQLite, Redis"}],"education":[{"degree":"Bachelor's in Computer Engineering","institution":"COMSATS University, Lahore","date":"Graduation Date: Aug 2020"},{"degree":"Master's in Data Science","institution":"Information Technology University, Lahore","date":"Graduation Date: Jan 2026"}],"certifications":[{"name":"SQL (Basics)","link":"https://www.hackerrank.com/certificates/74f51a1465c9","link_name":"HackerRank","date":"Nov 2022"},{"name":"Deep Neural Networks with PyTorch","link":"https://www.coursera.org/account/accomplishments/verify/U3EKJ74NZKG9","link_name":"IBM (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Engineering for Production (MLOps)","link":"https://coursera.org/verify/specialization/WRV6YBNUY6J4","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2022"},{"name":"Learn GitHub Actions for CI/CD DevOps Pipelines","link":null,"link_name":"Udemy","date":"Nov 2023"},{"name":"Introduction to C++","link":null,"link_name":"Simplilearn","date":"Nov 2023"},{"name":"Machine Learning Modeling Pipelines in Production","link":"https://www.coursera.org/account/accomplishments/verify/MUDQSM5ZUY5G","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Data Lifecycle in Production","link":"https://www.coursera.org/account/accomplishments/verify/EWZT8ZE9GJ2M","link_name":"DeepLearning.AI (Coursera)","date":"Dec 2022"},{"name":"Introduction to Machine Learning in Production","link":"https://www.coursera.org/account/accomplishments/verify/RZG4ZV7SDBWT","link_name":"DeepLearning.AI (Coursera)","date":"Nov 2022"},{"name":"Registered Computer Engineer","link":null,"link_name":"Pakistan Engineering Council","date":"Oct 2021"}]},"projects":[{"created_at":"2026-12-19T17:54:47.564709Z","demo_url":null,"description":null,"featured":true,"forks":0,"hidden":false,"homepage":null,"html_url":"https://github.com/usamaimdadsian/urdu-phonetic-keyboard","id":"218065c6-5612-43f1-a33d-3caa89a8515f","impact":null,"language":"TypeScript","last_synced_at":"2026-12-20T11:00:48.599164Z","name":"urdu-phonetic-keyboard","problem":null,"pushed_at":"2026-12-19T14:36:43Z","readme":"$11","repo_id":1503295209,"slug":"urdu-phonetic-keyboard","solution":null,"sort_order":0,"stars":0,"summary":null,"technologies":[],"topics":[],"updated_at":"2026-12-20T11:00:48.599164Z"}]},"slug":"urdu-phonetic-keyboard"}],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"repo","t":"d","k":"urdu-phonetic-keyboard","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0q4ey_uy6-l29.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"tomorrow","data-crt":"off","className":"qWPVXG_variable LBIahW_variable j-1uQW_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","$L6",null,{}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"urdu-phonetic-keyboard | USAMA IMDAD"}],["$","meta","1",{"name":"robots","content":"index, follow"}],["$","meta","2",{"property":"og:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","3",{"property":"og:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}],["$","meta","4",{"property":"og:site_name","content":"USAMA IMDAD"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","8",{"name":"twitter:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"1nWYtfcG_i4LreoQgWeNd"}
+1c:I[38497,["$2"],"OutletBoundary"]
+12:["$","script","script-0",{"src":"/_next/static/chunks/0a46nh7dm_h1x.js","async":true}]
+13:["$","$L1c",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+8:300
+1d:null
+1b:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

@@ -1,41 +1,164 @@
 1:"$Sreact.fragment"
-2:I[5244,[],""]
-3:I[3866,[],""]
-5:I[6213,[],"OutletBoundary"]
-7:I[6213,[],"MetadataBoundary"]
-9:I[6213,[],"ViewportBoundary"]
-b:I[4835,[],""]
-:HL["/_next/static/media/06ac09dcb8ec7d56-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/49ea3fe8282ee5be-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/d3d08a68a6f9df85-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/d4d543e2c04cd1cb-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/dece0821e8ed059f-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/72f288791f010e68.css","style"]
-0:{"P":null,"b":"ih2xOumo6BOi6y2GO25rC","p":"","c":["","projects","node-express-typescript-boilerplate"],"i":false,"f":[[["",{"children":["projects",{"children":[["repo","node-express-typescript-boilerplate","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/72f288791f010e68.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"tomorrow","data-crt":"off","className":"__variable_d3c08f __variable_63910a __variable_a20091","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","segmentPath":["children","projects","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["repo","node-express-typescript-boilerplate","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","segmentPath":["children","projects","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L4",null,["$","$L5",null,{"children":"$L6"}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","-TdIhKZQwwdzJ9R3B1rTX",{"children":[["$","$L7",null,{"children":"$L8"}],["$","$L9",null,{"children":"$La"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]]}],false]],"m":"$undefined","G":["$b","$undefined"],"s":false,"S":true}
-a:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-8:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"node-express-typescript-boilerplate | projects"}],["$","link","2",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]]
-6:null
-c:I[5623,["28","static/chunks/28-c6f3dbc8c0067c49.js","623","static/chunks/623-c6e5a819a4dd53f2.js","586","static/chunks/app/projects/%5Brepo%5D/page-2da7b9cdde865021.js"],"default"]
-d:I[4947,["28","static/chunks/28-c6f3dbc8c0067c49.js","623","static/chunks/623-c6e5a819a4dd53f2.js","586","static/chunks/app/projects/%5Brepo%5D/page-2da7b9cdde865021.js"],"default"]
-e:T4aa0,<h2>RESTful API Node Server Boilerplate</h2><p><a href="https://travis-ci.org/hagopj13/node-express-boilerplate.svg?branch=master" target="_blank" rel="noopener noreferrer">![Build Status</a>](https://travis-ci.org/hagopj13/node-express-boilerplate) <a href="https://coveralls.io/repos/github/hagopj13/node-express-boilerplate/badge.svg?branch=master" target="_blank" rel="noopener noreferrer">![Coverage Status</a>](https://coveralls.io/github/hagopj13/node-express-boilerplate?branch=master) <a href="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" target="_blank" rel="noopener noreferrer">![PRs Welcome</a>](http://makeapullrequest.com)</p><p>A boilerplate/starter project for quickly building RESTful APIs using Node.js, Express, and Mongoose.</p><p>By running a single command, you will get a production-ready Node.js app installed and fully configured on your machine. The app comes with many built-in features, such as authentication using JWT, request validation, unit and integration tests, continuous integration, docker support, API documentation, pagination, etc. For more details, check the features list below.</p><h3>Quick Start</h3><p>To create a project, simply run:</p><pre><code>npx create-nodejs-express-app &lt;project-name&gt;</code></pre><p>Or</p><pre><code>npm init nodejs-express-app &lt;project-name&gt;</code></pre><h3>Manual Installation</h3><p>If you would still prefer to do the installation manually, follow these steps:</p><p>Clone the repo:</p><pre><code>git clone --depth 1 https://github.com/hagopj13/node-express-boilerplate.git
-cd node-express-boilerplate
-npx rimraf ./.git</code></pre><p>Install the dependencies:</p><pre><code>yarn install</code></pre><p>Set the environment variables:</p><pre><code>cp .env.example .env
+2:"/_next/static/chunks/0q4ey_uy6-l29.js"
+3:I[32523,["$2"],"default"]
+4:I[85488,["$2"],"default"]
+5:"/_next/static/chunks/2djiuq2zhpjry.js"
+6:I[67139,["$2","$5"],"default"]
+c:I[38497,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[38497,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[38497,["$2"],"$12"]
+15:I[90416,["$2"],"default",1]
+:HL["/_next/static/chunks/01akwylnvvrsg.css","style"]
+:HL["/_next/static/media/FiraCode-s.p.060qjcmg_41f4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_400-s.p.3xdfs0-p_zi4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_500-s.p.11q3guvgd1r20.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/IBMPlexMono_700-s.p.2dfeoyem8ph0h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/JetBrainsMono-s.p.013tcyr58qp0n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/_next/static/chunks/0a46nh7dm_h1x.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"repo","t":"d","k":"node-express-typescript-boilerplate","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"projects","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","projects","node-express-typescript-boilerplate"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0q4ey_uy6-l29.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"tomorrow","data-crt":"off","className":"qWPVXG_variable LBIahW_variable j-1uQW_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01akwylnvvrsg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1nWYtfcG_i4LreoQgWeNd"}
+16:"/_next/static/chunks/0a46nh7dm_h1x.js"
+17:I[33191,["$2","$16"],"default"]
+8:C
+18:T3adb,# RESTful API Node Server Boilerplate
 
-# open .env and modify the environment variables (if needed)</code></pre><h3>Table of Contents</h3><ul><li>[Features](#features)</li><li>[Commands](#commands)</li><li>[Environment Variables](#environment-variables)</li><li>[Project Structure](#project-structure)</li><li>[API Documentation](#api-documentation)</li><li>[Error Handling](#error-handling)</li><li>[Validation](#validation)</li><li>[Authentication](#authentication)</li><li>[Authorization](#authorization)</li><li>[Logging](#logging)</li><li>[Custom Mongoose Plugins](#custom-mongoose-plugins)</li><li>[Linting](#linting)</li><li>[Contributing](#contributing)</li></ul><h3>Features</h3><ul><li><strong>NoSQL database</strong>: <a href="https://www.mongodb.com" target="_blank" rel="noopener noreferrer">MongoDB</a> object data modeling using <a href="https://mongoosejs.com" target="_blank" rel="noopener noreferrer">Mongoose</a></li><li><strong>Authentication and authorization</strong>: using <a href="http://www.passportjs.org" target="_blank" rel="noopener noreferrer">passport</a></li><li><strong>Validation</strong>: request data validation using <a href="https://github.com/hapijs/joi" target="_blank" rel="noopener noreferrer">Joi</a></li><li><strong>Logging</strong>: using <a href="https://github.com/winstonjs/winston" target="_blank" rel="noopener noreferrer">winston</a> and <a href="https://github.com/expressjs/morgan" target="_blank" rel="noopener noreferrer">morgan</a></li><li><strong>Testing</strong>: unit and integration tests using <a href="https://jestjs.io" target="_blank" rel="noopener noreferrer">Jest</a></li><li><strong>Error handling</strong>: centralized error handling mechanism</li><li><strong>API documentation</strong>: with <a href="https://github.com/Surnet/swagger-jsdoc" target="_blank" rel="noopener noreferrer">swagger-jsdoc</a> and <a href="https://github.com/scottie1984/swagger-ui-express" target="_blank" rel="noopener noreferrer">swagger-ui-express</a></li><li><strong>Process management</strong>: advanced production process management using <a href="https://pm2.keymetrics.io" target="_blank" rel="noopener noreferrer">PM2</a></li><li><strong>Dependency management</strong>: with <a href="https://yarnpkg.com" target="_blank" rel="noopener noreferrer">Yarn</a></li><li><strong>Environment variables</strong>: using <a href="https://github.com/motdotla/dotenv" target="_blank" rel="noopener noreferrer">dotenv</a> and <a href="https://github.com/kentcdodds/cross-env#readme" target="_blank" rel="noopener noreferrer">cross-env</a></li><li><strong>Security</strong>: set security HTTP headers using <a href="https://helmetjs.github.io" target="_blank" rel="noopener noreferrer">helmet</a></li><li><strong>Santizing</strong>: sanitize request data against xss and query injection</li><li><strong>CORS</strong>: Cross-Origin Resource-Sharing enabled using <a href="https://github.com/expressjs/cors" target="_blank" rel="noopener noreferrer">cors</a></li><li><strong>Compression</strong>: gzip compression with <a href="https://github.com/expressjs/compression" target="_blank" rel="noopener noreferrer">compression</a></li><li><strong>CI</strong>: continuous integration with <a href="https://travis-ci.org" target="_blank" rel="noopener noreferrer">Travis CI</a></li><li><strong>Docker support</strong></li><li><strong>Code coverage</strong>: using <a href="https://coveralls.io" target="_blank" rel="noopener noreferrer">coveralls</a></li><li><strong>Code quality</strong>: with <a href="https://www.codacy.com" target="_blank" rel="noopener noreferrer">Codacy</a></li><li><strong>Git hooks</strong>: with <a href="https://github.com/typicode/husky" target="_blank" rel="noopener noreferrer">husky</a> and <a href="https://github.com/okonet/lint-staged" target="_blank" rel="noopener noreferrer">lint-staged</a></li><li><strong>Linting</strong>: with <a href="https://eslint.org" target="_blank" rel="noopener noreferrer">ESLint</a> and <a href="https://prettier.io" target="_blank" rel="noopener noreferrer">Prettier</a></li><li><strong>Editor config</strong>: consistent editor configuration using <a href="https://editorconfig.org" target="_blank" rel="noopener noreferrer">EditorConfig</a></li></ul><h3>Commands</h3><p>Running locally:</p><pre><code>yarn dev</code></pre><p>Running in production:</p><pre><code>yarn start</code></pre><p>Testing:</p><pre><code># run all tests
+[![Build Status](https://travis-ci.org/hagopj13/node-express-boilerplate.svg?branch=master)](https://travis-ci.org/hagopj13/node-express-boilerplate)
+[![Coverage Status](https://coveralls.io/repos/github/hagopj13/node-express-boilerplate/badge.svg?branch=master)](https://coveralls.io/github/hagopj13/node-express-boilerplate?branch=master)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+
+A boilerplate/starter project for quickly building RESTful APIs using Node.js, Express, and Mongoose.
+
+By running a single command, you will get a production-ready Node.js app installed and fully configured on your machine. The app comes with many built-in features, such as authentication using JWT, request validation, unit and integration tests, continuous integration, docker support, API documentation, pagination, etc. For more details, check the features list below.
+
+## Quick Start
+
+To create a project, simply run:
+
+```bash
+npx create-nodejs-express-app <project-name>
+```
+
+Or
+
+```bash
+npm init nodejs-express-app <project-name>
+```
+
+## Manual Installation
+
+If you would still prefer to do the installation manually, follow these steps:
+
+Clone the repo:
+
+```bash
+git clone --depth 1 https://github.com/hagopj13/node-express-boilerplate.git
+cd node-express-boilerplate
+npx rimraf ./.git
+```
+
+Install the dependencies:
+
+```bash
+yarn install
+```
+
+Set the environment variables:
+
+```bash
+cp .env.example .env
+
+# open .env and modify the environment variables (if needed)
+```
+
+## Table of Contents
+
+- [Features](#features)
+- [Commands](#commands)
+- [Environment Variables](#environment-variables)
+- [Project Structure](#project-structure)
+- [API Documentation](#api-documentation)
+- [Error Handling](#error-handling)
+- [Validation](#validation)
+- [Authentication](#authentication)
+- [Authorization](#authorization)
+- [Logging](#logging)
+- [Custom Mongoose Plugins](#custom-mongoose-plugins)
+- [Linting](#linting)
+- [Contributing](#contributing)
+
+## Features
+
+- **NoSQL database**: [MongoDB](https://www.mongodb.com) object data modeling using [Mongoose](https://mongoosejs.com)
+- **Authentication and authorization**: using [passport](http://www.passportjs.org)
+- **Validation**: request data validation using [Joi](https://github.com/hapijs/joi)
+- **Logging**: using [winston](https://github.com/winstonjs/winston) and [morgan](https://github.com/expressjs/morgan)
+- **Testing**: unit and integration tests using [Jest](https://jestjs.io)
+- **Error handling**: centralized error handling mechanism
+- **API documentation**: with [swagger-jsdoc](https://github.com/Surnet/swagger-jsdoc) and [swagger-ui-express](https://github.com/scottie1984/swagger-ui-express)
+- **Process management**: advanced production process management using [PM2](https://pm2.keymetrics.io)
+- **Dependency management**: with [Yarn](https://yarnpkg.com)
+- **Environment variables**: using [dotenv](https://github.com/motdotla/dotenv) and [cross-env](https://github.com/kentcdodds/cross-env#readme)
+- **Security**: set security HTTP headers using [helmet](https://helmetjs.github.io)
+- **Santizing**: sanitize request data against xss and query injection
+- **CORS**: Cross-Origin Resource-Sharing enabled using [cors](https://github.com/expressjs/cors)
+- **Compression**: gzip compression with [compression](https://github.com/expressjs/compression)
+- **CI**: continuous integration with [Travis CI](https://travis-ci.org)
+- **Docker support**
+- **Code coverage**: using [coveralls](https://coveralls.io)
+- **Code quality**: with [Codacy](https://www.codacy.com)
+- **Git hooks**: with [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/okonet/lint-staged)
+- **Linting**: with [ESLint](https://eslint.org) and [Prettier](https://prettier.io)
+- **Editor config**: consistent editor configuration using [EditorConfig](https://editorconfig.org)
+
+## Commands
+
+Running locally:
+
+```bash
+yarn dev
+```
+
+Running in production:
+
+```bash
+yarn start
+```
+
+Testing:
+
+```bash
+# run all tests
 yarn test
 
 # run all tests in watch mode
 yarn test:watch
 
 # run test coverage
-yarn coverage</code></pre><p>Docker:</p><pre><code># run docker container in development mode
+yarn coverage
+```
+
+Docker:
+
+```bash
+# run docker container in development mode
 yarn docker:dev
 
 # run docker container in production mode
 yarn docker:prod
 
 # run all tests in a docker container
-yarn docker:test</code></pre><p>Linting:</p><pre><code># run ESLint
+yarn docker:test
+```
+
+Linting:
+
+```bash
+# run ESLint
 yarn lint
 
 # fix ESLint errors
@@ -45,7 +168,15 @@ yarn lint:fix
 yarn prettier
 
 # fix prettier errors
-yarn prettier:fix</code></pre><h3>Environment Variables</h3><p>The environment variables can be found and modified in the <code>.env</code> file. They come with these default values:</p><pre><code># Port number
+yarn prettier:fix
+```
+
+## Environment Variables
+
+The environment variables can be found and modified in the `.env` file. They come with these default values:
+
+```bash
+# Port number
 PORT=3000
 
 # URL of the Mongo DB
@@ -65,7 +196,13 @@ SMTP_HOST=email-server
 SMTP_PORT=587
 SMTP_USERNAME=email-server-username
 SMTP_PASSWORD=email-server-password
-EMAIL_FROM=support@yourapp.com</code></pre><h3>Project Structure</h3><pre><code>src\
+EMAIL_FROM=support@yourapp.com
+```
+
+## Project Structure
+
+```
+src\
  |--config\         # Environment variables and configuration related things
  |--controllers\    # Route controllers (controller layer)
  |--docs\           # Swagger files
@@ -76,51 +213,173 @@ EMAIL_FROM=support@yourapp.com</code></pre><h3>Project Structure</h3><pre><code>
  |--utils\          # Utility classes and functions
  |--validations\    # Request data validation schemas
  |--app.js          # Express app
- |--index.js        # App entry point</code></pre><h3>API Documentation</h3><p>To view the list of available APIs and their specifications, run the server and go to <code>http://localhost:3000/v1/docs</code> in your browser. This documentation page is automatically generated using the <a href="https://swagger.io/" target="_blank" rel="noopener noreferrer">swagger</a> definitions written as comments in the route files.</p><h4>API Endpoints</h4><p>List of available routes:</p><p><strong>Auth routes</strong>:\ <code>POST /v1/auth/register</code> - register\ <code>POST /v1/auth/login</code> - login\ <code>POST /v1/auth/refresh-tokens</code> - refresh auth tokens\ <code>POST /v1/auth/forgot-password</code> - send reset password email\ <code>POST /v1/auth/reset-password</code> - reset password\ <code>POST /v1/auth/send-verification-email</code> - send verification email\ <code>POST /v1/auth/verify-email</code> - verify email</p><p><strong>User routes</strong>:\ <code>POST /v1/users</code> - create a user\ <code>GET /v1/users</code> - get all users\ <code>GET /v1/users/:userId</code> - get user\ <code>PATCH /v1/users/:userId</code> - update user\ <code>DELETE /v1/users/:userId</code> - delete user</p><h3>Error Handling</h3><p>The app has a centralized error handling mechanism.</p><p>Controllers should try to catch the errors and forward them to the error handling middleware (by calling <code>next(error)</code>). For convenience, you can also wrap the controller inside the catchAsync utility wrapper, which forwards the error.</p><pre><code>const catchAsync = require(&#39;../utils/catchAsync&#39;);
+ |--index.js        # App entry point
+```
 
-const controller = catchAsync(async (req, res) =&gt; {
+## API Documentation
+
+To view the list of available APIs and their specifications, run the server and go to `http://localhost:3000/v1/docs` in your browser. This documentation page is automatically generated using the [swagger](https://swagger.io/) definitions written as comments in the route files.
+
+### API Endpoints
+
+List of available routes:
+
+**Auth routes**:\
+`POST /v1/auth/register` - register\
+`POST /v1/auth/login` - login\
+`POST /v1/auth/refresh-tokens` - refresh auth tokens\
+`POST /v1/auth/forgot-password` - send reset password email\
+`POST /v1/auth/reset-password` - reset password\
+`POST /v1/auth/send-verification-email` - send verification email\
+`POST /v1/auth/verify-email` - verify email
+
+**User routes**:\
+`POST /v1/users` - create a user\
+`GET /v1/users` - get all users\
+`GET /v1/users/:userId` - get user\
+`PATCH /v1/users/:userId` - update user\
+`DELETE /v1/users/:userId` - delete user
+
+## Error Handling
+
+The app has a centralized error handling mechanism.
+
+Controllers should try to catch the errors and forward them to the error handling middleware (by calling `next(error)`). For convenience, you can also wrap the controller inside the catchAsync utility wrapper, which forwards the error.
+
+```javascript
+const catchAsync = require('../utils/catchAsync');
+
+const controller = catchAsync(async (req, res) => {
   // this error will be forwarded to the error handling middleware
-  throw new Error(&#39;Something wrong happened&#39;);
-});</code></pre><p>The error handling middleware sends an error response, which has the following format:</p><pre><code>{
-  &quot;code&quot;: 404,
-  &quot;message&quot;: &quot;Not found&quot;
-}</code></pre><p>When running in development mode, the error response also contains the error stack.</p><p>The app has a utility ApiError class to which you can attach a response code and a message, and then throw it from anywhere (catchAsync will catch it).</p><p>For example, if you are trying to get a user from the DB who is not found, and you want to send a 404 error, the code should look something like:</p><pre><code>const httpStatus = require(&#39;http-status&#39;);
-const ApiError = require(&#39;../utils/ApiError&#39;);
-const User = require(&#39;../models/User&#39;);
+  throw new Error('Something wrong happened');
+});
+```
 
-const getUser = async (userId) =&gt; {
+The error handling middleware sends an error response, which has the following format:
+
+```json
+{
+  "code": 404,
+  "message": "Not found"
+}
+```
+
+When running in development mode, the error response also contains the error stack.
+
+The app has a utility ApiError class to which you can attach a response code and a message, and then throw it from anywhere (catchAsync will catch it).
+
+For example, if you are trying to get a user from the DB who is not found, and you want to send a 404 error, the code should look something like:
+
+```javascript
+const httpStatus = require('http-status');
+const ApiError = require('../utils/ApiError');
+const User = require('../models/User');
+
+const getUser = async (userId) => {
   const user = await User.findById(userId);
   if (!user) {
-    throw new ApiError(httpStatus.NOT_FOUND, &#39;User not found&#39;);
+    throw new ApiError(httpStatus.NOT_FOUND, 'User not found');
   }
-};</code></pre><h3>Validation</h3><p>Request data is validated using <a href="https://joi.dev/" target="_blank" rel="noopener noreferrer">Joi</a>. Check the <a href="https://joi.dev/api/" target="_blank" rel="noopener noreferrer">documentation</a> for more details on how to write Joi validation schemas.</p><p>The validation schemas are defined in the <code>src/validations</code> directory and are used in the routes by providing them as parameters to the <code>validate</code> middleware.</p><pre><code>const express = require(&#39;express&#39;);
-const validate = require(&#39;../../middlewares/validate&#39;);
-const userValidation = require(&#39;../../validations/user.validation&#39;);
-const userController = require(&#39;../../controllers/user.controller&#39;);
+};
+```
+
+## Validation
+
+Request data is validated using [Joi](https://joi.dev/). Check the [documentation](https://joi.dev/api/) for more details on how to write Joi validation schemas.
+
+The validation schemas are defined in the `src/validations` directory and are used in the routes by providing them as parameters to the `validate` middleware.
+
+```javascript
+const express = require('express');
+const validate = require('../../middlewares/validate');
+const userValidation = require('../../validations/user.validation');
+const userController = require('../../controllers/user.controller');
 
 const router = express.Router();
 
-router.post(&#39;/users&#39;, validate(userValidation.createUser), userController.createUser);</code></pre><h3>Authentication</h3><p>To require authentication for certain routes, you can use the <code>auth</code> middleware.</p><pre><code>const express = require(&#39;express&#39;);
-const auth = require(&#39;../../middlewares/auth&#39;);
-const userController = require(&#39;../../controllers/user.controller&#39;);
+router.post('/users', validate(userValidation.createUser), userController.createUser);
+```
+
+## Authentication
+
+To require authentication for certain routes, you can use the `auth` middleware.
+
+```javascript
+const express = require('express');
+const auth = require('../../middlewares/auth');
+const userController = require('../../controllers/user.controller');
 
 const router = express.Router();
 
-router.post(&#39;/users&#39;, auth(), userController.createUser);</code></pre><p>These routes require a valid JWT access token in the Authorization request header using the Bearer schema. If the request does not contain a valid access token, an Unauthorized (401) error is thrown.</p><p><strong>Generating Access Tokens</strong>:</p><p>An access token can be generated by making a successful call to the register (<code>POST /v1/auth/register</code>) or login (<code>POST /v1/auth/login</code>) endpoints. The response of these endpoints also contains refresh tokens (explained below).</p><p>An access token is valid for 30 minutes. You can modify this expiration time by changing the <code>JWT_ACCESS_EXPIRATION_MINUTES</code> environment variable in the .env file.</p><p><strong>Refreshing Access Tokens</strong>:</p><p>After the access token expires, a new access token can be generated, by making a call to the refresh token endpoint (<code>POST /v1/auth/refresh-tokens</code>) and sending along a valid refresh token in the request body. This call returns a new access token and a new refresh token.</p><p>A refresh token is valid for 30 days. You can modify this expiration time by changing the <code>JWT_REFRESH_EXPIRATION_DAYS</code> environment variable in the .env file.</p><h3>Authorization</h3><p>The <code>auth</code> middleware can also be used to require certain rights/permissions to access a route.</p><pre><code>const express = require(&#39;express&#39;);
-const auth = require(&#39;../../middlewares/auth&#39;);
-const userController = require(&#39;../../controllers/user.controller&#39;);
+router.post('/users', auth(), userController.createUser);
+```
+
+These routes require a valid JWT access token in the Authorization request header using the Bearer schema. If the request does not contain a valid access token, an Unauthorized (401) error is thrown.
+
+**Generating Access Tokens**:
+
+An access token can be generated by making a successful call to the register (`POST /v1/auth/register`) or login (`POST /v1/auth/login`) endpoints. The response of these endpoints also contains refresh tokens (explained below).
+
+An access token is valid for 30 minutes. You can modify this expiration time by changing the `JWT_ACCESS_EXPIRATION_MINUTES` environment variable in the .env file.
+
+**Refreshing Access Tokens**:
+
+After the access token expires, a new access token can be generated, by making a call to the refresh token endpoint (`POST /v1/auth/refresh-tokens`) and sending along a valid refresh token in the request body. This call returns a new access token and a new refresh token.
+
+A refresh token is valid for 30 days. You can modify this expiration time by changing the `JWT_REFRESH_EXPIRATION_DAYS` environment variable in the .env file.
+
+## Authorization
+
+The `auth` middleware can also be used to require certain rights/permissions to access a route.
+
+```javascript
+const express = require('express');
+const auth = require('../../middlewares/auth');
+const userController = require('../../controllers/user.controller');
 
 const router = express.Router();
 
-router.post(&#39;/users&#39;, auth(&#39;manageUsers&#39;), userController.createUser);</code></pre><p>In the example above, an authenticated user can access this route only if that user has the <code>manageUsers</code> permission.</p><p>The permissions are role-based. You can view the permissions/rights of each role in the <code>src/config/roles.js</code> file.</p><p>If the user making the request does not have the required permissions to access this route, a Forbidden (403) error is thrown.</p><h3>Logging</h3><p>Import the logger from <code>src/config/logger.js</code>. It is using the <a href="https://github.com/winstonjs/winston" target="_blank" rel="noopener noreferrer">Winston</a> logging library.</p><p>Logging should be done according to the following severity levels (ascending order from most important to least important):</p><pre><code>const logger = require(&#39;&lt;path to src&gt;/config/logger&#39;);
+router.post('/users', auth('manageUsers'), userController.createUser);
+```
 
-logger.error(&#39;message&#39;); // level 0
-logger.warn(&#39;message&#39;); // level 1
-logger.info(&#39;message&#39;); // level 2
-logger.http(&#39;message&#39;); // level 3
-logger.verbose(&#39;message&#39;); // level 4
-logger.debug(&#39;message&#39;); // level 5</code></pre><p>In development mode, log messages of all severity levels will be printed to the console.</p><p>In production mode, only <code>info</code>, <code>warn</code>, and <code>error</code> logs will be printed to the console.\ It is up to the server (or process manager) to actually read them from the console and store them in log files.\ This app uses pm2 in production mode, which is already configured to store the logs in log files.</p><p>Note: API request information (request url, response code, timestamp, etc.) are also automatically logged (using <a href="https://github.com/expressjs/morgan" target="_blank" rel="noopener noreferrer">morgan</a>).</p><h3>Custom Mongoose Plugins</h3><p>The app also contains 2 custom mongoose plugins that you can attach to any mongoose model schema. You can find the plugins in <code>src/models/plugins</code>.</p><pre><code>const mongoose = require(&#39;mongoose&#39;);
-const { toJSON, paginate } = require(&#39;./plugins&#39;);
+In the example above, an authenticated user can access this route only if that user has the `manageUsers` permission.
+
+The permissions are role-based. You can view the permissions/rights of each role in the `src/config/roles.js` file.
+
+If the user making the request does not have the required permissions to access this route, a Forbidden (403) error is thrown.
+
+## Logging
+
+Import the logger from `src/config/logger.js`. It is using the [Winston](https://github.com/winstonjs/winston) logging library.
+
+Logging should be done according to the following severity levels (ascending order from most important to least important):
+
+```javascript
+const logger = require('<path to src>/config/logger');
+
+logger.error('message'); // level 0
+logger.warn('message'); // level 1
+logger.info('message'); // level 2
+logger.http('message'); // level 3
+logger.verbose('message'); // level 4
+logger.debug('message'); // level 5
+```
+
+In development mode, log messages of all severity levels will be printed to the console.
+
+In production mode, only `info`, `warn`, and `error` logs will be printed to the console.\
+It is up to the server (or process manager) to actually read them from the console and store them in log files.\
+This app uses pm2 in production mode, which is already configured to store the logs in log files.
+
+Note: API request information (request url, response code, timestamp, etc.) are also automatically logged (using [morgan](https://github.com/expressjs/morgan)).
+
+## Custom Mongoose Plugins
+
+The app also contains 2 custom mongoose plugins that you can attach to any mongoose model schema. You can find the plugins in `src/models/plugins`.
+
+```javascript
+const mongoose = require('mongoose');
+const { toJSON, paginate } = require('./plugins');
 
 const userSchema = mongoose.Schema(
   {
@@ -132,17 +391,81 @@ const userSchema = mongoose.Schema(
 userSchema.plugin(toJSON);
 userSchema.plugin(paginate);
 
-const User = mongoose.model(&#39;User&#39;, userSchema);</code></pre><h4>toJSON</h4><p>The toJSON plugin applies the following changes in the toJSON transform call:</p><ul><li>removes \_\_v, createdAt, updatedAt, and any schema path that has private: true</li><li>replaces \_id with id</li></ul><h4>paginate</h4><p>The paginate plugin adds the <code>paginate</code> static method to the mongoose schema.</p><p>Adding this plugin to the <code>User</code> model schema will allow you to do the following:</p><pre><code>const queryUsers = async (filter, options) =&gt; {
+const User = mongoose.model('User', userSchema);
+```
+
+### toJSON
+
+The toJSON plugin applies the following changes in the toJSON transform call:
+
+- removes \_\_v, createdAt, updatedAt, and any schema path that has private: true
+- replaces \_id with id
+
+### paginate
+
+The paginate plugin adds the `paginate` static method to the mongoose schema.
+
+Adding this plugin to the `User` model schema will allow you to do the following:
+
+```javascript
+const queryUsers = async (filter, options) => {
   const users = await User.paginate(filter, options);
   return users;
-};</code></pre><p>The <code>filter</code> param is a regular mongo filter.</p><p>The <code>options</code> param can have the following (optional) fields:</p><pre><code>const options = {
-  sortBy: &#39;name:desc&#39;, // sort order
+};
+```
+
+The `filter` param is a regular mongo filter.
+
+The `options` param can have the following (optional) fields:
+
+```javascript
+const options = {
+  sortBy: 'name:desc', // sort order
   limit: 5, // maximum results per page
   page: 2, // page number
-};</code></pre><p>The plugin also supports sorting by multiple criteria (separated by a comma): <code>sortBy: name:desc,role:asc</code></p><p>The <code>paginate</code> method returns a Promise, which fulfills with an object having the following properties:</p><pre><code>{
-  &quot;results&quot;: [],
-  &quot;page&quot;: 2,
-  &quot;limit&quot;: 5,
-  &quot;totalPages&quot;: 10,
-  &quot;totalResults&quot;: 48
-}</code></pre><h3>Linting</h3><p>Linting is done using <a href="https://eslint.org/" target="_blank" rel="noopener noreferrer">ESLint</a> and <a href="https://prettier.io" target="_blank" rel="noopener noreferrer">Prettier</a>.</p><p>In this app, ESLint is configured to follow the <a href="https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb-base" target="_blank" rel="noopener noreferrer">Airbnb JavaScript style guide</a> with some modifications. It also extends <a href="https://github.com/prettier/eslint-config-prettier" target="_blank" rel="noopener noreferrer">eslint-config-prettier</a> to turn off all rules that are unnecessary or might conflict with Prettier.</p><p>To modify the ESLint configuration, update the <code>.eslintrc.json</code> file. To modify the Prettier configuration, update the <code>.prettierrc.json</code> file.</p><p>To prevent a certain file or directory from being linted, add it to <code>.eslintignore</code> and <code>.prettierignore</code>.</p><p>To maintain a consistent coding style across different IDEs, the project contains <code>.editorconfig</code></p><h3>Contributing</h3><p>Contributions are more than welcome! Please check out the [contributing guide](CONTRIBUTING.md).</p><h3>Inspirations</h3><ul><li><a href="https://github.com/danielfsousa/express-rest-es2017-boilerplate" target="_blank" rel="noopener noreferrer">danielfsousa/express-rest-es2017-boilerplate</a></li><li><a href="https://github.com/madhums/node-express-mongoose" target="_blank" rel="noopener noreferrer">madhums/node-express-mongoose</a></li><li><a href="https://github.com/kunalkapadia/express-mongoose-es6-rest-api" target="_blank" rel="noopener noreferrer">kunalkapadia/express-mongoose-es6-rest-api</a></li></ul><h3>License</h3><p>[MIT](LICENSE)</p>4:["$","$Lc",null,{"children":["$","div",null,{"className":"doc","children":["$","div",null,{"className":"doc__inner","children":[["$","$Ld",null,{"href":"/projects","children":"← back to projects"}],["$","p",null,{"className":"doc__kicker","children":["cat ~/projects/","node-express-typescript-boilerplate","/README.md"]}],["$","h1",null,{"className":"doc__title","children":"node-express-typescript-boilerplate"}],["$","p",null,{"className":"doc__desc","children":""}],["$","div",null,{"className":"doc__actions","children":[["$","a",null,{"className":"doc__btn","href":"https://github.com/usamaimdadsian/node-express-typescript-boilerplate","target":"_blank","rel":"noopener noreferrer","children":"Open Repository ↗"}],null]}],["$","div",null,{"className":"doc__meta","children":[["$","span",null,{"children":["owner ",["$","b",null,{"children":"usamaimdadsian"}]]}],["$","span",null,{"children":["lang ",["$","b",null,{"children":"—"}]]}],["$","span",null,{"children":["updated ",["$","b",null,{"children":"Apr 28, 2022"}]]}],["$","span",null,{"children":["★ ",["$","b",null,{"children":1}]]}]]}],null,["$","article",null,{"className":"doc__article","dangerouslySetInnerHTML":{"__html":"$e"}}]]}]}]}]
+};
+```
+
+The plugin also supports sorting by multiple criteria (separated by a comma): `sortBy: name:desc,role:asc`
+
+The `paginate` method returns a Promise, which fulfills with an object having the following properties:
+
+```json
+{
+  "results": [],
+  "page": 2,
+  "limit": 5,
+  "totalPages": 10,
+  "totalResults": 48
+}
+```
+
+## Linting
+
+Linting is done using [ESLint](https://eslint.org/) and [Prettier](https://prettier.io).
+
+In this app, ESLint is configured to follow the [Airbnb JavaScript style guide](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb-base) with some modifications. It also extends [eslint-config-prettier](https://github.com/prettier/eslint-config-prettier) to turn off all rules that are unnecessary or might conflict with Prettier.
+
+To modify the ESLint configuration, update the `.eslintrc.json` file. To modify the Prettier configuration, update the `.prettierrc.json` file.
+
+To prevent a certain file or directory from being linted, add it to `.eslintignore` and `.prettierignore`.
+
+To maintain a consistent coding style across different IDEs, the project contains `.editorconfig`
+
+## Contributing
+
+Contributions are more than welcome! Please check out the [contributing guide](CONTRIBUTING.md).
+
+## Inspirations
+
+- [danielfsousa/express-rest-es2017-boilerplate](https://github.com/danielfsousa/express-rest-es2017-boilerplate)
+- [madhums/node-express-mongoose](https://github.com/madhums/node-express-mongoose)
+- [kunalkapadia/express-mongoose-es6-rest-api](https://github.com/kunalkapadia/express-mongoose-es6-rest-api)
+
+## License
+
+[MIT](LICENSE)
+b:["$","$L17",null,{"snapshot":{"portfolio":{"profile":{"name":"USAMA IMDAD","title":"Applied AI Engineer · Co-founder at Naqsh","bio":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail.","location":"Lahore, Pakistan","email":"usamaimdadsian@gmail.com","avatar_url":null,"socials":{"blog":"https://tlueaftab.com/","blog_name":"TlueAftab","github":"https://github.com/usamaimdadsian/","github_name":"usamaimdadsian","linkedin":"https://www.linkedin.com/in/usama-imdad/","linkedin_name":"linkedin.com/in/usama-imdad","upwork":"https://www.upwork.com/freelancers/~011205f723950c7f04","upwork_name":"Usama Imdad","x":"https://x.com/UsamaImdadSian/","x_name":"@UsamaImdadSian","youtube":"https://www.youtube.com/@UsamaImdadSian","youtube_name":"@UsamaImdadSian"}},"experience":[{"id":"633cc36a-4d9e-481b-96d5-b63aa22be662","role":"Co-founder","organization":"Naqsh","date_text":"Jun 2026 - Present","kind":"work"},{"id":"f152a568-b0c3-4d4c-a98a-228609902296","role":"Full Stack Developer","organization":"Vending Central, Lahore","date_text":"Feb 2023 - Present","kind":"work"},{"id":"1e840109-1a72-48c6-a49d-b62f0bd8c84c","role":"ML Engineer","organization":"iNeuronltd, Lahore","date_text":"Feb 2022 - Oct 2022","kind":"work"},{"id":"89a061b2-dc1a-4191-a738-16642ce288a2","role":"Full Stack Developer","organization":"Slimlogix, Lahore","date_text":"Dec 2020 - Feb 2022","kind":"work"},{"id":"bc266a6f-cb91-4d44-93a0-039c17c740f4","role":"Developer","organization":null,"date_text":"Aug 2020 - Present","kind":"project"},{"id":"b0cfc446-799c-4e28-a6ee-a882ae38a351","role":"Data Scientist / AI Engineer","organization":"Maincode, Remote","date_text":"Aug 2025 - Jun 2026","kind":"work"},{"id":"d843980e-8cf8-4bfd-ab03-74510d530ecb","role":"Research Assistant","organization":"Lahore University of Management Sciences","date_text":"Feb 2023 - Present","kind":"work"},{"id":"dd5d0020-abee-491d-8446-607698568a0d","role":"Computer Vision Products","organization":"Detection, tracking, gaze, face recognition","date_text":null,"kind":"project"},{"id":"1967079f-b8ca-4eee-9ab7-42ca9d1eae67","role":"Recommendation & Web Platforms","organization":"React, Node.js, Laravel","date_text":null,"kind":"project"},{"id":"8ca7feae-0cc2-41dc-82a5-e6a0b49a33de","role":"Edge & Streaming Optimization","organization":"FFmpeg, Jetson, NGINX","date_text":null,"kind":"project"},{"id":"6ce370b3-76d6-476a-854e-e1c5aafc477a","role":"Automation Workflows","organization":"Scraping, publishing, SEO","date_text":null,"kind":"project"},{"id":"4929216f-2ad7-4f54-8988-8979bd70428a","role":"Deployment & Infrastructure","organization":"Docker, NGINX, Linux VPS","date_text":null,"kind":"project"}],"skills":[{"key":"Applied AI & Computer Vision","value":"Computer vision, PyTorch, Edge inference, YOLO, Detectron2, Transformers, CLIP, TensorFlow"},{"key":"Data & LLM Infrastructure","value":"LLM data pipelines, RAG, Apache Nutch, Airflow, ETL, LangChain, LangGraph, Spark, Pandas"},{"key":"Cloud & Deployment","value":"AWS, Docker, Linux, NGINX, CI/CD, NVIDIA Jetson, FFmpeg, RTSP/HLS, Observability"},{"key":"Full-Stack Engineering","value":"React, Next.js, Flask, Node.js, Laravel, Vue.js, REST APIs, n8n"},{"key":"Languages & Databases","value":"Python, JavaScript/TypeScript, PostgreSQL, C++, PHP, MySQL, MongoDB, SQLite, Redis"}],"education":[{"degree":"Bachelor's in Computer Engineering","institution":"COMSATS University, Lahore","date":"Graduation Date: Aug 2020"},{"degree":"Master's in Data Science","institution":"Information Technology University, Lahore","date":"Graduation Date: Jan 2026"}],"certifications":[{"name":"SQL (Basics)","link":"https://www.hackerrank.com/certificates/74f51a1465c9","link_name":"HackerRank","date":"Nov 2022"},{"name":"Deep Neural Networks with PyTorch","link":"https://www.coursera.org/account/accomplishments/verify/U3EKJ74NZKG9","link_name":"IBM (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Engineering for Production (MLOps)","link":"https://coursera.org/verify/specialization/WRV6YBNUY6J4","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2022"},{"name":"Learn GitHub Actions for CI/CD DevOps Pipelines","link":null,"link_name":"Udemy","date":"Nov 2023"},{"name":"Introduction to C++","link":null,"link_name":"Simplilearn","date":"Nov 2023"},{"name":"Machine Learning Modeling Pipelines in Production","link":"https://www.coursera.org/account/accomplishments/verify/MUDQSM5ZUY5G","link_name":"DeepLearning.AI (Coursera)","date":"Jan 2023"},{"name":"Machine Learning Data Lifecycle in Production","link":"https://www.coursera.org/account/accomplishments/verify/EWZT8ZE9GJ2M","link_name":"DeepLearning.AI (Coursera)","date":"Dec 2022"},{"name":"Introduction to Machine Learning in Production","link":"https://www.coursera.org/account/accomplishments/verify/RZG4ZV7SDBWT","link_name":"DeepLearning.AI (Coursera)","date":"Nov 2022"},{"name":"Registered Computer Engineer","link":null,"link_name":"Pakistan Engineering Council","date":"Oct 2021"}]},"projects":[{"created_at":"2026-12-19T08:50:05.803357Z","demo_url":null,"description":null,"featured":false,"forks":0,"hidden":false,"homepage":null,"html_url":"https://github.com/usamaimdadsian/node-express-typescript-boilerplate","id":"533877ed-b34e-4ad0-a1a0-52fee3859370","impact":null,"language":null,"last_synced_at":"2026-06-10T22:00:44.775Z","name":"node-express-typescript-boilerplate","problem":null,"pushed_at":"2022-04-28T17:09:49Z","readme":"$18","repo_id":504572353,"slug":"node-express-typescript-boilerplate","solution":null,"sort_order":0,"stars":1,"summary":null,"technologies":[],"topics":[],"updated_at":"2026-12-19T08:50:05.803357Z"}]},"slug":"node-express-typescript-boilerplate"}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"node-express-typescript-boilerplate | USAMA IMDAD"}],["$","meta","1",{"name":"robots","content":"index, follow"}],["$","meta","2",{"property":"og:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","3",{"property":"og:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}],["$","meta","4",{"property":"og:site_name","content":"USAMA IMDAD"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"USAMA IMDAD — Applied AI Engineer · Co-founder at Naqsh"}],["$","meta","8",{"name":"twitter:description","content":"I build applied AI systems, from computer vision and edge inference to data pipelines and production web applications. At Naqsh, I lead product and the computer vision pipeline behind virtual try-on for fashion retail."}]]
